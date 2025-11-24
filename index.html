@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ceylon Diaries - Discover Sri Lanka</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Page Loader -->
+    <div id="pageLoader" class="page-loader">
+        <div class="loader-content">
+            <img src="media/logo-02.png" alt="Ceylon Diaries" class="loader-logo">
+            <div class="loader-text">
+                <span>C</span>
+                <span>E</span>
+                <span>Y</span>
+                <span>L</span>
+                <span>O</span>
+                <span>N</span>
+                <span class="space"></span>
+                <span>D</span>
+                <span>I</span>
+                <span>A</span>
+                <span>R</span>
+                <span>I</span>
+                <span>E</span>
+                <span>S</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="media/logo-02.png" alt="Ceylon Diaries Logo" class="logo-image">
+                <span class="logo-text">CEYLON<br>DIARIES</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="blogs.html" class="nav-link">Blogs</a></li>
+            </ul>
+            <div class="search-container">
+                <input type="text" id="searchInput" class="search-input" placeholder="Search destinations...">
+                <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+                <div id="searchResults" class="search-results"></div>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Carousel -->
+    <section id="home" class="hero-section">
+        
+        <div class="carousel">
+            
+            <!-- Carousel Items -->
+            <div class="carousel-item active">
+                <div class="container">
+                    <div class="container carousel-content">
+                        <h1 class="hero-title">Discover the Pearl of the Indian Ocean</h1>
+                        <p class="hero-text">Explore Sri Lanka's breathtaking landscapes, ancient temples, pristine beaches, and vibrant wildlife</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-explore" onclick="window.location.href='destinations.html'">Explore Destinations</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                
+            <div class="carousel-item">
+                <div class="container">
+                <div class="container carousel-content">
+                    <h1 class="hero-title">Journey Through 2,500 Years of History</h1>
+                    <p class="hero-text">From ancient kingdoms to colonial heritage, experience the rich cultural tapestry of Ceylon</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-explore" onclick="window.location.href='destinations.html'">Explore Destinations</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="carousel-item">
+                <div class="container">
+                <div class="container carousel-content">
+                    <h1 class="hero-title">Adventure Awaits in Paradise</h1>
+                    <p class="hero-text">Trek misty mountains, surf pristine waves, spot wild leopards, and sip world-class tea</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-explore" onclick="window.location.href='destinations.html'">Explore Destinations</button>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <!-- Carousel Navigation Buttons -->
+            <button class="carousel-control prev" onclick="changeSlide(-1)" aria-label="Previous slide">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="carousel-control next" onclick="changeSlide(1)" aria-label="Next slide">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+        <!-- Scroll Down Arrow -->
+        <div class="scroll-down" onclick="scrollToNextSection()">
+            <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+        <!-- Carousel Indicators -->
+        <div class="carousel-indicators">
+            <span class="indicator active" onclick="goToSlide(0)"></span>
+            <span class="indicator" onclick="goToSlide(1)"></span>
+            <span class="indicator" onclick="goToSlide(2)"></span>
+        </div>
+    </section>
+
+    <!-- Section 2: Featured locations -->
+    <section class="content-section" id="section-2">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-text">
+                    <h2>Reveal Sri Lanka with CEYLON DIARIES</h2>
+                    <p>Discover Sri Lanka's most breathtaking destinations, where ancient heritage meets natural splendor. From pristine beaches to misty mountains, vibrant cities to serene temples. Embark on a journey that captures the heart of the Pearl of the Indian Ocean.</p>
+                </div>              
+                <div class="section-content">
+                    <div class="destinations-carousel-controls">
+                        <button class="dest-carousel-btn dest-prev" onclick="changeDestSlide(-1)" aria-label="Previous destinations">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="15 18 9 12 15 6"></polyline>
+                            </svg>
+                        </button>
+                        <button class="dest-carousel-btn dest-next" onclick="changeDestSlide(1)" aria-label="Next destinations">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="9 18 15 12 9 6"></polyline>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div class="destinations-carousel-wrapper">
+                        <div class="destinations-carousel">
+                            <!-- Destinations will be dynamically loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Experience Sri Lanka -->
+    <section class="content-section ">
+        <div class="container">
+            <h2>Experience Sri Lanka's Diversity</h2>
+            <p>From pristine beaches to ancient temples, lush tea plantations to thrilling wildlife safaris. Discover many faces of Ceylon</p>
+            
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-image" style="background-image: url('media/destinations/yala/gettyimages-1333635110-612x612.jpg')">
+                        <div class="offer-overlay">
+                            <h3>Wildlife<br>Safari Adventures</h3>
+                            <button class="btn-explore-more" onclick="window.location.href='destinations.html'">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image" style="background-image: url('media/destinations/temple-of-tooth/sri-lanka-2107620_640.jpg')">
+                        <div class="offer-overlay">
+                            <h3>Ancient<br>Heritage Sites</h3>
+                            <button class="btn-explore-more" onclick="window.location.href='destinations.html'">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="offer-card">
+                    <div class="offer-image" style="background-image: url('media/destinations/mirissa-beach/gettyimages-519850873-612x612.jpg')">
+                        <div class="offer-overlay">
+                            <h3>Beach<br>Paradises</h3>
+                            <button class="btn-explore-more" onclick="window.location.href='destinations.html'">Explore More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Sigiriya Feature -->
+    <section class="philosophy-section">
+        <div class="philosophy-container">
+            <div class="philosophy-content">
+                <h2>Sigiriya: The Eighth Wonder of the World</h2>
+                <p>Rising 200 meters above the surrounding plains, Sigiriya stands as a testament to ancient Sri Lankan ingenuity and grandeur. This 5th-century rock fortress, once home to King Kashyapa, is one of Asia's most remarkable archaeological treasures.</p>
+                <p>Climb past the famous frescoes of the "Sigiriya Maidens," walk through the Mirror Wall adorned with ancient poetry, and ascend through the massive Lion's Gate. At the summit, discover the ruins of a royal palace and panoramic views that stretch across the lush Sri Lankan landscape.</p>
+                <p>A UNESCO World Heritage Site, Sigiriya is more than stone and history. It's a journey through time, showcasing the brilliance of ancient architecture, art, and landscape design that continues to inspire wonder today.</p>
+            </div>
+            <div class="philosophy-video">
+                <button class="video-play-btn" onclick="openVideoModal()">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal" onclick="closeVideoModal()">
+        <div class="video-modal-content" onclick="event.stopPropagation()">
+            <button class="video-close-btn" onclick="closeVideoModal()">×</button>
+            <iframe id="videoFrame" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Section 5: The Journal -->
+    <section class="content-section journal-section">
+        <div class="container">
+            <div class="journal-header">
+                <div class="journal-text">
+                    <h2>The Journal: Stories from Paradise</h2>
+                    <p>Explore curated stories and travel inspiration that celebrate the spirit of Sri Lanka. Its landscapes, culture, and soulful experiences.</p>
+                </div>
+            </div>
+            
+            <div class="journal-controls">
+                <button class="journal-btn journal-prev" onclick="changeJournalSlide(-1)" aria-label="Previous article">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                <button class="journal-btn journal-next" onclick="changeJournalSlide(1)" aria-label="Next article">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="journal-carousel-wrapper">
+                <div class="journal-carousel">
+                    <!-- Journals will be dynamically loaded here -->
+                </div>
+            </div>
+
+            <div class="journal-indicators">
+                <span class="journal-indicator active" onclick="goToJournalSlide(0)"></span>
+                <span class="journal-indicator" onclick="goToJournalSlide(1)"></span>
+                <span class="journal-indicator" onclick="goToJournalSlide(2)"></span>
+                <span class="journal-indicator" onclick="goToJournalSlide(3)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-quote">
+                <h2>"Discover the Pearl of the Indian Ocean"</h2>
+                <p>Your comprehensive guide to Sri Lanka's most captivating destinations, cultural treasures, and unforgettable experiences.</p>
+            </div>
+            
+            <div class="footer-content">
+                <div class="footer-section footer-links">
+                    <h4 onclick="toggleFooterLinks()">Quick Links <span class="footer-toggle">+</span></h4>
+                    <ul id="footerLinksList">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section footer-contact">
+                    <h4 onclick="toggleFooterContact()">Contact Info <span class="footer-toggle">+</span></h4>
+                    <div id="footerContactContent">
+                        <p class="footer-location">Kandy, Sri Lanka</p>
+                        <p class="footer-phone">+94 77 123 4567</p>
+                        <p class="footer-email">info@ceylondiaries.lk</p>
+                        <div class="footer-social">
+                        <a href="#" aria-label="Facebook"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                        <a href="#" aria-label="Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-section footer-subscribe">
+                    <h4>Stay Inspired</h4>
+                    <p>Subscribe to receive travel tips, destination guides, and inspiration for your Sri Lankan adventure.</p>
+                    <form class="footer-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© CEYLON DIARIES 2025. All Rights Reserved. Developed by JAYANI <3</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script src="destinations.js"></script>
+    <script src="journals.js"></script>
+</body>
+</html>

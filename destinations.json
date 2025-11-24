@@ -1,0 +1,748 @@
+{
+  "destinations": [
+    {
+      "id": 1,
+      "name": "Temple of the Sacred Tooth Relic",
+      "district": "Kandy",
+      "province": "Central Province",
+      "description": "The Temple of the Sacred Tooth Relic is one of the most sacred Buddhist temples in Sri Lanka. Located in the royal palace complex of the former Kingdom of Kandy, it houses the relic of the tooth of the Buddha. The temple is a UNESCO World Heritage site and attracts thousands of pilgrims and tourists daily.",
+      "images": [
+        "media/destinations/temple-of-tooth/gettyimages-2051340213-612x612.jpg",
+        "media/destinations/temple-of-tooth/gettyimages-1208129784-612x612.jpg",
+        "media/destinations/temple-of-tooth/gettyimages-620370698-612x612.jpg",
+        "media/destinations/temple-of-tooth/gettyimages-621825976-612x612.jpg",
+        "media/destinations/temple-of-tooth/gettyimages-927327478-612x612.jpg",
+        "media/destinations/temple-of-tooth/sri-lanka-2107620_640.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Lake Gregory",
+      "district": "Nuwara Eliya",
+      "province": "Central Province",
+      "description": "Lake Gregory is a picturesque reservoir located in Nuwara Eliya, surrounded by lush tea plantations and misty mountains. Built during the British colonial period, this serene lake offers boating, horseback riding, and scenic walks. The cool climate and stunning views make it a perfect escape.",
+      "images": [
+        "media/destinations/gregory-park/gettyimages-1008046572-612x612.jpg",
+        "media/destinations/gregory-park/gettyimages-1008046580-612x612.jpg",
+        "media/destinations/gregory-park/gettyimages-1216612286-612x612.jpg",
+        "media/destinations/gregory-park/gettyimages-1216612465-612x612.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Sigiriya Rock Fortress",
+      "district": "Matale",
+      "province": "Central Province",
+      "description": "Sigiriya is an ancient rock fortress and palace ruins surrounded by the remains of an extensive network of gardens, reservoirs, and other structures. This UNESCO World Heritage site features spectacular frescoes and the famous Lion's Gate. Climbing to the top rewards visitors with breathtaking panoramic views.",
+      "images": [
+        "media/destinations/sigiriya/gettyimages-550859245-612x612.jpg",
+        "media/destinations/sigiriya/gettyimages-899214654-612x612.jpg",
+        "media/destinations/sigiriya/gettyimages-960478948-612x612.jpg",
+        "media/destinations/sigiriya/gettyimages-1402612615-612x612.jpg",
+        "media/destinations/sigiriya/gettyimages-1441928899-612x612.jpg",
+        "media/destinations/sigiriya/gettyimages-2162625384-612x612.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Galle Fort",
+      "district": "Galle",
+      "province": "Southern Province",
+      "description": "Galle Fort is a UNESCO World Heritage site and the best-preserved colonial sea fortress in South Asia. Built by the Portuguese and later fortified by the Dutch, it features cobblestone streets, colonial buildings, boutique shops, and cafes. The fort walls offer stunning ocean views, especially at sunset.",
+      "images": [
+        "media/destinations/galle-forte/gettyimages-171572602-612x612.jpg",
+        "media/destinations/galle-forte/gettyimages-562347689-612x612.jpg",
+        "media/destinations/galle-forte/gettyimages-924399024-612x612.jpg",
+        "media/destinations/galle-forte/gettyimages-957501824-612x612.jpg",
+        "media/destinations/galle-forte/gettyimages-1150415140-612x612.jpg",
+        "media/destinations/galle-forte/gettyimages-1254219156-612x612.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Yala National Park",
+      "district": "Hambantota",
+      "province": "Southern Province",
+      "description": "Yala National Park is Sri Lanka's most visited and second-largest national park. It's renowned for having one of the highest leopard densities in the world. The park also features elephants, sloth bears, crocodiles, and a rich variety of bird species. Safari tours offer unforgettable wildlife experiences.",
+      "images": [
+        "media/destinations/yala/gettyimages-548241553-612x612.jpg",
+        "media/destinations/yala/gettyimages-637681882-612x612.jpg",
+        "media/destinations/yala/gettyimages-648274898-612x612.jpg",
+        "media/destinations/yala/gettyimages-1333635110-612x612.jpg",
+        "media/destinations/yala/gettyimages-2170592347-612x612.jpg",
+        "media/destinations/yala/gettyimages-2233452528-612x612.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mirissa Beach",
+      "district": "Matara",
+      "province": "Southern Province",
+      "description": "Mirissa is a small town on the south coast famous for its stunning crescent-shaped beach with golden sand and turquoise waters. It's one of the best spots in Sri Lanka for whale watching, especially during the season from November to April. The beach also offers excellent surfing and snorkeling opportunities.",
+      "images": [
+        "media/destinations/mirissa-beach/gettyimages-519850873-612x612.jpg",
+        "media/destinations/mirissa-beach/gettyimages-553822763-612x612.jpg",
+        "media/destinations/mirissa-beach/gettyimages-812577188-612x612.jpg",
+        "media/destinations/mirissa-beach/gettyimages-924410756-612x612.jpg",
+        "media/destinations/mirissa-beach/gettyimages-2162681925-612x612.jpg",
+        "media/destinations/mirissa-beach/gettyimages-2164074186-612x612.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Dambulla Cave Temple",
+      "district": "Matale",
+      "province": "Central Province",
+      "description": "The Dambulla Cave Temple, also known as the Golden Temple, is a UNESCO World Heritage site featuring five caves under a massive overhanging rock. The caves contain over 150 Buddha statues and beautiful murals covering the walls and ceilings. It's the largest and best-preserved cave temple complex in Sri Lanka.",
+      "images": [
+        "media/destinations/dambulla-cave-temple/gettyimages-521283044-612x612.jpg",
+        "media/destinations/dambulla-cave-temple/gettyimages-550859063-612x612.jpg",
+        "media/destinations/dambulla-cave-temple/gettyimages-550859191-612x612.jpg",
+        "media/destinations/dambulla-cave-temple/gettyimages-550859243-612x612.jpg",
+        "media/destinations/dambulla-cave-temple/gettyimages-553919641-612x612.jpg",
+        "media/destinations/dambulla-cave-temple/gettyimages-1209494779-612x612.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Ella Rock",
+      "district": "Badulla",
+      "province": "Uva Province",
+      "description": "Ella Rock is a popular hiking location offering panoramic views of tea plantations, waterfalls, and the surrounding hills. The trek takes about 2-3 hours through scenic landscapes. The summit provides breathtaking 360-degree views and is especially beautiful during sunrise.",
+      "images": [
+        "media/destinations/ella-rock/gettyimages-667379134-612x612.jpg",
+        "media/destinations/ella-rock/gettyimages-812558302-612x612.jpg",
+        "media/destinations/ella-rock/gettyimages-1372094582-612x612.jpg",
+        "media/destinations/ella-rock/gettyimages-2093701341-612x612.jpg",
+        "media/destinations/ella-rock/gettyimages-2164074726-612x612.jpg",
+        "media/destinations/ella-rock/gettyimages-2164074902-612x612.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Nine Arch Bridge",
+      "district": "Badulla",
+      "province": "Uva Province",
+      "description": "The Nine Arch Bridge in Ella is one of Sri Lanka's most iconic landmarks. This colonial-era bridge stands amidst lush greenery and tea plantations. Built entirely of brick and stone without any steel, it's an engineering marvel. The best time to visit is when trains pass over the bridge.",
+      "images": [
+        "media/destinations/nine-arch/gettyimages-1293460992-612x612.jpg",
+        "media/destinations/nine-arch/gettyimages-1368664526-612x612.jpg",
+        "media/destinations/nine-arch/gettyimages-1471544486-612x612.jpg",
+        "media/destinations/nine-arch/gettyimages-2183673558-612x612.jpg",
+        "media/destinations/nine-arch/gettyimages-2183673560-612x612.jpg",
+        "media/destinations/nine-arch/gettyimages-2183673749-612x612.jpg"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Udawalawe National Park",
+      "district": "Ratnapura",
+      "province": "Sabaragamuwa Province",
+      "description": "Udawalawe National Park is famous for its large elephant population. The park was created to provide a sanctuary for wild animals displaced by the construction of the Udawalawe Reservoir. Besides elephants, visitors can spot water buffalo, crocodiles, and numerous bird species.",
+      "images": [
+        "media/destinations/udawalawe/gettyimages-95605767-612x612.jpg",
+        "media/destinations/udawalawe/gettyimages-933217162-612x612.jpg",
+        "media/destinations/udawalawe/gettyimages-933217230-612x612.jpg",
+        "media/destinations/udawalawe/gettyimages-933217418-612x612.jpg",
+        "media/destinations/udawalawe/gettyimages-946144062-612x612.jpg",
+        "media/destinations/udawalawe/gettyimages-984636714-612x612.jpg"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Horton Plains National Park",
+      "district": "Nuwara Eliya",
+      "province": "Central Province",
+      "description": "Horton Plains is a protected area covered by montane grassland and cloud forest. It's home to World's End, a sheer cliff with a 880m drop offering stunning views. The park also features Baker's Falls and unique wildlife including the endemic purple-faced langur.",
+      "images": [
+        "media/destinations/horton-plains/gettyimages-97544709-612x612.jpg",
+        "media/destinations/horton-plains/gettyimages-1590523741831-ab7e8b8f9c7f-612x612.jpg",
+        "media/destinations/horton-plains/gettyimages-957526916-612x612.jpg",
+        "media/destinations/horton-plains/gettyimages-957527416-612x612.jpg",
+        "media/destinations/horton-plains/gettyimages-957527438-612x612.jpg",
+        "media/destinations/horton-plains/gettyimages-981541114-612x612.jpg"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Anuradhapura Ancient City",
+      "district": "Anuradhapura",
+      "province": "North Central Province",
+      "description": "Anuradhapura was the first established kingdom in ancient Sri Lanka and served as the capital for over 1,400 years. This UNESCO World Heritage site features massive dagobas, ancient pools, and the sacred Bodhi Tree, believed to be the oldest historically authenticated tree in the world.",
+      "images": [
+        "media/destinations/anuradhapura/gettyimages-520870236-612x612.jpg",
+        "media/destinations/anuradhapura/gettyimages-520870366-612x612.jpg",
+        "media/destinations/anuradhapura/gettyimages-550859283-612x612.jpg",
+        "media/destinations/anuradhapura/gettyimages-552960539-612x612.jpg",
+        "media/destinations/anuradhapura/gettyimages-1278582739-612x612.jpg",
+        "media/destinations/anuradhapura/gettyimages-2216020264-612x612.jpg"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Polonnaruwa Ancient City",
+      "district": "Polonnaruwa",
+      "province": "North Central Province",
+      "description": "Polonnaruwa was the second capital of Sri Lanka after Anuradhapura. This UNESCO World Heritage site features well-preserved ruins including the Gal Vihara rock temple with magnificent Buddha statues carved from granite. The ancient city showcases advanced irrigation and architectural skills.",
+      "images": [
+        "media/destinations/polonnaruwa/gettyimages-520925292-612x612.jpg",
+        "media/destinations/polonnaruwa/gettyimages-523358344-612x612.jpg",
+        "media/destinations/polonnaruwa/gettyimages-550563381-612x612.jpg",
+        "media/destinations/polonnaruwa/gettyimages-550859287-612x612.jpg",
+        "media/destinations/polonnaruwa/gettyimages-812537250-612x612.jpg",
+        "media/destinations/polonnaruwa/gettyimages-1210622327-612x612.jpg"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Arugam Bay",
+      "district": "Ampara",
+      "province": "Eastern Province",
+      "description": "Arugam Bay is a world-renowned surfing location on the east coast. The bay offers consistent waves from April to September, attracting surfers from around the globe. The laid-back beach town also features wildlife safaris, yoga retreats, and beautiful sunrises.",
+      "images": [
+        "media/destinations/arugambay/gettyimages-148533485-612x612.jpg",
+        "media/destinations/arugambay/gettyimages-157719706-612x612.jpg",
+        "media/destinations/arugambay/gettyimages-458945275-612x612.jpg",
+        "media/destinations/arugambay/gettyimages-458960349-612x612.jpg",
+        "media/destinations/arugambay/gettyimages-1258541849-612x612.jpg",
+        "media/destinations/arugambay/gettyimages-1258542176-612x612.jpg"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Trincomalee",
+      "district": "Trincomalee",
+      "province": "Eastern Province",
+      "description": "Trincomalee boasts some of Sri Lanka's most beautiful beaches, including Nilaveli and Uppuveli. The city features one of the finest natural harbors in the world. Nearby Pigeon Island National Park offers excellent snorkeling and diving opportunities with vibrant coral reefs.",
+      "images": [
+        "media/destinations/trincomalee/gettyimages-520870168-612x612.jpg",
+        "media/destinations/trincomalee/gettyimages-550859079-612x612.jpg",
+        "media/destinations/trincomalee/gettyimages-925269096-612x612.jpg",
+        "media/destinations/trincomalee/gettyimages-1362535632-612x612.jpg",
+        "media/destinations/trincomalee/gettyimages-1362538939-612x612.jpg",
+        "media/destinations/trincomalee/gettyimages-2180626023-612x612.jpg"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Jaffna Fort",
+      "district": "Jaffna",
+      "province": "Northern Province",
+      "description": "Jaffna Fort is a historic fort built by the Portuguese and later expanded by the Dutch. It's one of the largest and best-preserved colonial forts in Asia. The fort offers insights into Sri Lanka's colonial history and provides panoramic views of Jaffna city.",
+      "images": [
+        "media/destinations/jaffna-fort/gettyimages-520628021-612x612.jpg",
+        "media/destinations/jaffna-fort/gettyimages-520628025-612x612.jpg",
+        "media/destinations/jaffna-fort/gettyimages-986317660-612x612.jpg",
+        "media/destinations/jaffna-fort/gettyimages-1232871211-612x612.jpg",
+        "media/destinations/jaffna-fort/gettyimages-1232871378-612x612.jpg",
+        "media/destinations/jaffna-fort/gettyimages-1245565933-612x612.jpg"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Nallur Kandaswamy Temple",
+      "district": "Jaffna",
+      "province": "Northern Province",
+      "description": "Nallur Kandaswamy Temple is one of the most significant Hindu temples in Jaffna. Dedicated to Lord Murugan, the temple features stunning Dravidian architecture with colorful gopurams. The annual festival attracts thousands of devotees and showcases traditional Tamil culture.",
+      "images": [
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-557750959-612x612.jpg",
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-847693274-612x612.jpg",
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-847693316-612x612.jpg",
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-866938512-612x612.jpg",
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-866938630-612x612.jpg",
+        "media/destinations/nallur-kandaswamy-temple/gettyimages-967168286-612x612.jpg"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Wilpattu National Park",
+      "district": "Puttalam",
+      "province": "North Western Province",
+      "description": "Wilpattu is Sri Lanka's largest national park, known for its natural lakes called 'willus'. The park is home to leopards, elephants, sloth bears, and various bird species. Its dense jungle and pristine wilderness offer an authentic safari experience.",
+      "images": [
+        "media/destinations/wilpattu-national-park/gettyimages-949676314-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-988006904-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-988006914-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-988006918-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-988006924-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-988027542-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-1325285266-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-1490397748-612x612.jpg",
+        "media/destinations/wilpattu-national-park/gettyimages-2168975389-612x612.jpg"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Kalpitiya",
+      "district": "Puttalam",
+      "province": "North Western Province",
+      "description": "Kalpitiya is a coastal town famous for kite surfing and dolphin watching. The peninsula features pristine beaches, mangroves, and lagoons. From November to March, the waters are filled with dolphins, and the area is also a breeding ground for various whale species.",
+      "images": [
+        "media/destinations/kalpitiya/gettyimages-146009176-612x612.jpg",
+        "media/destinations/kalpitiya/gettyimages-1206644865-612x612.jpg",
+        "media/destinations/kalpitiya/gettyimages-1303574386-612x612.jpg",
+        "media/destinations/kalpitiya/gettyimages-1355342390-612x612.jpg",
+        "media/destinations/kalpitiya/gettyimages-1355364007-612x612.jpg",
+        "media/destinations/kalpitiya/gettyimages-1360547661-612x612.jpg"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Negombo Beach",
+      "district": "Gampaha",
+      "province": "Western Province",
+      "description": "Negombo is a major coastal city known for its long sandy beaches and fresh seafood. The city has a rich colonial history reflected in its Dutch canal system and churches. The bustling fish market and lagoon boat rides offer authentic local experiences.",
+      "images": [
+        "media/destinations/negombo-beach/gettyimages-583817225-612x612.jpg",
+        "media/destinations/negombo-beach/gettyimages-584787680-612x612.jpg",
+        "media/destinations/negombo-beach/gettyimages-639988776-612x612.jpg",
+        "media/destinations/negombo-beach/gettyimages-826724160-612x612.jpg",
+        "media/destinations/negombo-beach/gettyimages-1298250221-612x612.jpg",
+        "media/destinations/negombo-beach/gettyimages-1483046185-612x612.jpg"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Gangaramaya Temple",
+      "district": "Colombo",
+      "province": "Western Province",
+      "description": "Gangaramaya Temple is one of Colombo's most important Buddhist temples, showcasing a mix of Sri Lankan, Thai, Indian, and Chinese architecture. The temple features a museum with an eclectic collection of artifacts, a library, and a peaceful lakeside setting.",
+      "images": [
+        "media/destinations/gangaramaya-temple/gettyimages-520872054-612x612.jpg",
+        "media/destinations/gangaramaya-temple/gettyimages-547370465-612x612.jpg",
+        "media/destinations/gangaramaya-temple/gettyimages-547370507-612x612.jpg",
+        "media/destinations/gangaramaya-temple/gettyimages-930134770-612x612.jpg",
+        "media/destinations/gangaramaya-temple/gettyimages-1209320584-612x612.jpg",
+        "media/destinations/gangaramaya-temple/gettyimages-1278981313-612x612.jpg"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Galle Face Green",
+      "district": "Colombo",
+      "province": "Western Province",
+      "description": "Galle Face Green is a popular ocean-side urban park stretching for half a kilometer along the coast. It's a favorite spot for locals and tourists to enjoy sunset views, fly kites, and sample street food. The promenade offers a perfect blend of leisure and local culture.",
+      "images": [
+        "media/destinations/galle-face-green/gettyimages-461958658-612x612.jpg",
+        "media/destinations/galle-face-green/gettyimages-945580064-612x612.jpg",
+        "media/destinations/galle-face-green/gettyimages-945580068-612x612.jpg",
+        "media/destinations/galle-face-green/gettyimages-945580086-612x612.jpg",
+        "media/destinations/galle-face-green/gettyimages-1912496613-612x612.jpg",
+        "media/destinations/galle-face-green/gettyimages-1985818861-612x612.jpg"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Hikkaduwa Beach",
+      "district": "Galle",
+      "province": "Southern Province",
+      "description": "Hikkaduwa is a vibrant beach town famous for its coral reefs and marine life. The beach offers excellent surfing, snorkeling, and diving opportunities. The coral sanctuary allows visitors to see sea turtles and colorful fish in their natural habitat.",
+      "images": [
+        "media/destinations/hikkaduwa-beach/gettyimages-614918730-612x612.jpg",
+        "media/destinations/hikkaduwa-beach/gettyimages-614918734-612x612.jpg",
+        "media/destinations/hikkaduwa-beach/gettyimages-614918736-612x612.jpg",
+        "media/destinations/hikkaduwa-beach/gettyimages-934089870-612x612.jpg",
+        "media/destinations/hikkaduwa-beach/gettyimages-934108672-612x612.jpg",
+        "media/destinations/hikkaduwa-beach/gettyimages-934111046-612x612.jpg"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Unawatuna Beach",
+      "district": "Galle",
+      "province": "Southern Province",
+      "description": "Unawatuna is a crescent-shaped beach with calm, crystal-clear waters protected by a coral reef. The beach is perfect for swimming and snorkeling. Nearby attractions include the Japanese Peace Pagoda and historic Galle Fort, just a few kilometers away.",
+      "images": [
+        "media/destinations/unawatuna-beach/gettyimages-95479012-612x612.jpg",
+        "media/destinations/unawatuna-beach/gettyimages-167626360-612x612.jpg",
+        "media/destinations/unawatuna-beach/gettyimages-934081296-612x612.jpg",
+        "media/destinations/unawatuna-beach/gettyimages-934081342-612x612.jpg",
+        "media/destinations/unawatuna-beach/gettyimages-934081348-612x612.jpg",
+        "media/destinations/unawatuna-beach/gettyimages-934081382-612x612.jpg"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Sinharaja Forest Reserve",
+      "district": "Ratnapura",
+      "province": "Sabaragamuwa Province",
+      "description": "Sinharaja is Sri Lanka's last viable area of primary tropical rainforest and a UNESCO World Heritage site. The reserve is home to numerous endemic species of trees, insects, amphibians, reptiles, birds, and mammals. Guided treks reveal the forest's incredible biodiversity.",
+      "images": [
+        "media/destinations/sinharaja-forest-reserve/gettyimages-520278806-612x612.jpg",
+        "media/destinations/sinharaja-forest-reserve/gettyimages-537093105-612x612.jpg",
+        "media/destinations/sinharaja-forest-reserve/gettyimages-949133070-612x612.jpg",
+        "media/destinations/sinharaja-forest-reserve/gettyimages-949160702-612x612.jpg",
+        "media/destinations/sinharaja-forest-reserve/gettyimages-988550932-612x612.jpg",
+        "media/destinations/sinharaja-forest-reserve/gettyimages-2235162572-612x612.jpg"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Adam's Peak",
+      "district": "Ratnapura",
+      "province": "Sabaragamuwa Province",
+      "description": "Adam's Peak (Sri Pada) is a 2,243m tall conical mountain considered sacred by multiple religions. The peak features a footprint-shaped mark believed to be that of Buddha, Shiva, or Adam. Pilgrims climb the mountain overnight to reach the summit for sunrise.",
+      "images": [
+        "media/destinations/adams-peak/gettyimages-511584878-612x612.jpg",
+        "media/destinations/adams-peak/gettyimages-1188335576-612x612.jpg",
+        "media/destinations/adams-peak/gettyimages-1188335622-612x612.jpg",
+        "media/destinations/adams-peak/gettyimages-1225365242-612x612.jpg",
+        "media/destinations/adams-peak/gettyimages-1264091295-612x612.jpg",
+        "media/destinations/adams-peak/gettyimages-1266063170-612x612.jpg"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Pinnawala Elephant Orphanage",
+      "district": "Kegalle",
+      "province": "Sabaragamuwa Province",
+      "description": "Pinnawala Elephant Orphanage is home to over 80 elephants, making it one of the largest elephant orphanages in the world. Visitors can watch elephants bathing in the river and feeding. The orphanage was established to care for abandoned and injured elephants.",
+      "images": [
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-186710693-612x612.jpg",
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-1150415132-612x612.jpg",
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-1237742316-612x612.jpg",
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-1351067617-612x612.jpg",
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-2166987892-612x612.jpg",
+        "media/destinations/pinnawala-elephant-orphanage/gettyimages-2199329189-612x612.jpg"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Bentota Beach",
+      "district": "Galle",
+      "province": "Southern Province",
+      "description": "Bentota is a coastal resort town known for its golden sandy beaches and water sports. The Bentota River offers boat rides through mangroves, while the beach is perfect for swimming, surfing, and jet skiing. Luxury resorts line the coastline.",
+      "images": [
+        "media/destinations/bentota-beach/gettyimages-492671742-612x612.jpg",
+        "media/destinations/bentota-beach/gettyimages-521442736-612x612.jpg",
+        "media/destinations/bentota-beach/gettyimages-550859237-612x612.jpg",
+        "media/destinations/bentota-beach/gettyimages-596965000-612x612.jpg",
+        "media/destinations/bentota-beach/gettyimages-1332763970-612x612.jpg",
+        "media/destinations/bentota-beach/gettyimages-2210026780-612x612.jpg"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Bundala National Park",
+      "district": "Hambantota",
+      "province": "Southern Province",
+      "description": "Bundala is a wetland sanctuary and an internationally important wintering ground for migratory water birds. The park is a designated Ramsar site and features diverse ecosystems including lagoons, dunes, and scrubland. It's home to large flocks of flamingos and various wader species.",
+      "images": [
+        "media/destinations/bundala-national-park/gettyimages-84299376-612x612.jpg",
+        "media/destinations/bundala-national-park/gettyimages-87328104-612x612.jpg",
+        "media/destinations/bundala-national-park/gettyimages-555492443-612x612.jpg",
+        "media/destinations/bundala-national-park/gettyimages-574846999-612x612.jpg",
+        "media/destinations/bundala-national-park/gettyimages-578951907-612x612.jpg",
+        "media/destinations/bundala-national-park/gettyimages-949675780-612x612.jpg"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Tangalle Beach",
+      "district": "Hambantota",
+      "province": "Southern Province",
+      "description": "Tangalle is a peaceful beach town on the southern coast featuring numerous bays with golden sand beaches. The area is less developed than other beach Locations, offering a tranquil escape. Rocky outcrops create natural pools perfect for swimming.",
+      "images": [
+        "media/destinations/tangalle-beach/gettyimages-812584318-612x612.jpg",
+        "media/destinations/tangalle-beach/gettyimages-831574238-612x612.jpg",
+        "media/destinations/tangalle-beach/gettyimages-924410756-612x612.jpg",
+        "media/destinations/tangalle-beach/gettyimages-1401551836-612x612.jpg",
+        "media/destinations/tangalle-beach/gettyimages-1402466889-612x612.jpg",
+        "media/destinations/tangalle-beach/gettyimages-2164076228-612x612.jpg"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Knuckles Mountain Range",
+      "district": "Kandy",
+      "province": "Central Province",
+      "description": "The Knuckles Mountain Range is a UNESCO World Heritage site featuring dramatic peaks, valleys, and waterfalls. The area is rich in biodiversity with numerous endemic species. Trekking routes range from easy walks to challenging multi-day hikes through montane forests.",
+      "images": [
+        "media/destinations/knuckles-mountain-range/gettyimages-801399366-612x612.jpg",
+        "media/destinations/knuckles-mountain-range/gettyimages-1901676292-612x612.jpg",
+        "media/destinations/knuckles-mountain-range/gettyimages-1901676794-612x612.jpg",
+        "media/destinations/knuckles-mountain-range/gettyimages-1901676800-612x612.jpg",
+        "media/destinations/knuckles-mountain-range/gettyimages-2211506210-612x612.jpg",
+        "media/destinations/knuckles-mountain-range/pexels-thilina-alagiyawanna-3266092-31001471.jpg"
+        ]
+    },
+    {
+      "id": 32,
+      "name": "Peradeniya Botanical Gardens",
+      "district": "Kandy",
+      "province": "Central Province",
+      "description": "The Royal Botanical Gardens of Peradeniya is one of the finest botanical gardens in Asia. Spread over 147 acres, it features over 4,000 species of plants including orchids, spices, medicinal plants, and palm trees. The giant bamboo collection and avenue of royal palms are particularly impressive.",
+      "images": [
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-913138496-612x612.jpg",
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-1232070690-612x612.jpg",
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-1232070723-612x612.jpg",
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-1232070786-612x612.jpg",
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-1232070844-612x612.jpg",
+        "media/destinations/peradeniya-botanical-gardens/gettyimages-1232070856-612x612.jpg"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Ravana Falls",
+      "district": "Badulla",
+      "province": "Uva Province",
+      "description": "Ravana Falls is one of the widest falls in Sri Lanka, cascading from a height of approximately 25 meters. According to legend, the waterfall is linked to the Ramayana epic. Located near Ella, it's easily accessible and offers a refreshing spot for swimming.",
+      "images": [
+        "media/destinations/ravana-falls/gettyimages-566442187-612x612.jpg",
+        "media/destinations/ravana-falls/gettyimages-566442205-612x612.jpg",
+        "media/destinations/ravana-falls/gettyimages-852240286-612x612.jpg",
+        "media/destinations/ravana-falls/gettyimages-988006262-612x612.jpg",
+        "media/destinations/ravana-falls/gettyimages-2191781011-612x612.jpg"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Little Adam's Peak",
+      "district": "Badulla",
+      "province": "Uva Province",
+      "description": "Little Adam's Peak is a relatively easy hike near Ella offering spectacular panoramic views of the surrounding hills and tea plantations. The trail winds through tea estates and takes about 30-45 minutes to reach the summit. It's a perfect introduction to hiking in Sri Lanka.",
+      "images": [
+        "media/destinations/little-adams-peak/gettyimages-638591100-612x612.jpg",
+        "media/destinations/little-adams-peak/gettyimages-638930578-612x612.jpg",
+        "media/destinations/little-adams-peak/gettyimages-641293150-612x612.jpg",
+        "media/destinations/little-adams-peak/gettyimages-954431306-612x612.jpg",
+        "media/destinations/little-adams-peak/gettyimages-1472816691-612x612.jpg",
+        "media/destinations/little-adams-peak/gettyimages-2183678039-612x612.jpg"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Lipton's Seat",
+      "district": "Badulla",
+      "province": "Uva Province",
+      "description": "Lipton's Seat is a viewpoint located in the Haputale mountain range, named after Sir Thomas Lipton who owned tea estates in the area. On a clear day, you can see seven provinces from this vantage point. The journey through tea plantations is spectacular.",
+      "images": [
+        "media/destinations/liptons-seat/gettyimages-709119293-612x612.jpg",
+        "media/destinations/liptons-seat/gettyimages-1142082717-612x612.jpg",
+        "media/destinations/liptons-seat/gettyimages-1149983854-612x612.jpg",
+        "media/destinations/liptons-seat/gettyimages-1382276954-612x612.jpg"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Minneriya National Park",
+      "district": "Polonnaruwa",
+      "province": "North Central Province",
+      "description": "Minneriya National Park is famous for 'The Gathering', one of the largest assemblies of Asian elephants in the world. During the dry season (June to September), hundreds of elephants congregate around the ancient Minneriya Tank. The park also features diverse birdlife and other wildlife.",
+      "images": [
+        "media/destinations/minneriya-national-park/gettyimages-595868956-612x612.jpg",
+        "media/destinations/minneriya-national-park/gettyimages-637679650-612x612.jpg",
+        "media/destinations/minneriya-national-park/gettyimages-1068096624-612x612.jpg",
+        "media/destinations/minneriya-national-park/gettyimages-1175692699-612x612.jpg",
+        "media/destinations/minneriya-national-park/gettyimages-1216624403-612x612.jpg",
+        "media/destinations/minneriya-national-park/gettyimages-1248577337-612x612.jpg"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Pidurangala Rock",
+      "district": "Matale",
+      "province": "Central Province",
+      "description": "Pidurangala Rock offers an alternative viewpoint to Sigiriya with equally stunning views. The climb is less crowded and more adventurous, featuring a Buddhist temple at the base and a giant reclining Buddha statue. The summit provides a unique perspective of Sigiriya Rock.",
+      "images": [
+        "media/destinations/pidurangala-rock/gettyimages-666322356-612x612.jpg",
+        "media/destinations/pidurangala-rock/gettyimages-899214650-612x612.jpg",
+        "media/destinations/pidurangala-rock/gettyimages-899214654-612x612.jpg",
+        "media/destinations/pidurangala-rock/gettyimages-980780084-612x612.jpg",
+        "media/destinations/pidurangala-rock/gettyimages-1494427395-612x612.jpg"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Kitulgala",
+      "district": "Kegalle",
+      "province": "Sabaragamuwa Province",
+      "description": "Kitulgala is an adventure sports hub famous for white water rafting on the Kelani River. The area was the filming location for 'The Bridge on the River Kwai'. Besides rafting, visitors can enjoy canyoning, waterfall abseiling, and jungle trekking in the surrounding rainforest.",
+      "images": [
+        "media/destinations/kitulgala/gettyimages-454312806-612x612.jpg",
+        "media/destinations/kitulgala/gettyimages-454312814-612x612.jpg",
+        "media/destinations/kitulgala/gettyimages-454312818-612x612.jpg",
+        "media/destinations/kitulgala/gettyimages-454312820-612x612.jpg",
+        "media/destinations/kitulgala/gettyimages-454312828-612x612.jpg",
+        "media/destinations/kitulgala/gettyimages-1142040199-612x612.jpg"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Mihintale",
+      "district": "Anuradhapura",
+      "province": "North Central Province",
+      "description": "Mihintale is a mountain peak that holds great religious significance as the site where Buddhism was officially introduced to Sri Lanka. The complex features ancient stupas, rock inscriptions, and meditation caves. Climbing the 1,840 steps to the summit offers panoramic views.",
+      "images": [
+        "media/destinations/mihintale/gettyimages-952286082-612x612.jpg",
+        "media/destinations/mihintale/gettyimages-998979232-612x612.jpg",
+        "media/destinations/mihintale/gettyimages-1140115610-612x612.jpg",
+        "media/destinations/mihintale/gettyimages-1177662400-612x612.jpg",
+        "media/destinations/mihintale/gettyimages-1197138385-612x612.jpg",
+        "media/destinations/mihintale/gettyimages-1427589252-612x612.jpg"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Mulkirigala Rock Temple",
+      "district": "Hambantota",
+      "province": "Southern Province",
+      "description": "Mulkirigala is an ancient Buddhist temple built on a massive rock overlooking the surrounding plains. The temple complex features seven levels with numerous caves containing Buddha statues and colorful frescoes. The climb rewards visitors with spectacular views and spiritual serenity.",
+      "images": [
+        "media/destinations/mulkirigala-rock-temple/gettyimages-548390683-612x612.jpg",
+        "media/destinations/mulkirigala-rock-temple/gettyimages-1178702534-612x612.jpg",
+        "media/destinations/mulkirigala-rock-temple/gettyimages-1225360469-612x612.jpg",
+        "media/destinations/mulkirigala-rock-temple/gettyimages-2214584800-612x612.jpg",
+        "media/destinations/mulkirigala-rock-temple/gettyimages-lpi3465_35-612x612.jpg",
+        "media/destinations/mulkirigala-rock-temple/gettyimages-lpi3465_36-612x612.jpg"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Mannar Island",
+      "district": "Mannar",
+      "province": "Northern Province",
+      "description": "Mannar Island is known for its unique ecosystem combining beaches, sand dunes, and scrubland. The area is a birdwatcher's paradise with numerous migratory species. Adam's Bridge, a chain of limestone shoals, connects Mannar to India and holds mythological significance.",
+      "images": [
+        "media/destinations/mannar-island/gettyimages-854258376-612x612.jpg",
+        "media/destinations/mannar-island/gettyimages-1124462690-612x612.jpg",
+        "media/destinations/mannar-island/gettyimages-1248515926-612x612.jpg",
+        "media/destinations/mannar-island/gettyimages-1358793519-612x612.jpg",
+        "media/destinations/mannar-island/gettyimages-1358793536-612x612.jpg",
+        "media/destinations/mannar-island/gettyimages-1481415051-612x612.jpg"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Batticaloa Lagoon",
+      "district": "Batticaloa",
+      "province": "Eastern Province",
+      "description": "Batticaloa Lagoon is a large estuarine lagoon famous for its 'singing fish' - a mysterious phenomenon where rhythmic sounds can be heard underwater during full moon nights. The lagoon offers boat rides, birdwatching, and beautiful sunsets.",
+      "images": [
+        "media/destinations/batticaloa-lagoon/gettyimages-51923253-612x612.jpg",
+        "media/destinations/batticaloa-lagoon/gettyimages-148930585-612x612.jpg",
+        "media/destinations/batticaloa-lagoon/gettyimages-539728479-612x612.jpg",
+        "media/destinations/batticaloa-lagoon/gettyimages-687048886-612x612.jpg",
+        "media/destinations/batticaloa-lagoon/gettyimages-687078456-612x612.jpg",
+        "media/destinations/batticaloa-lagoon/gettyimages-2214256599-612x612.jpg"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Kumana National Park",
+      "district": "Ampara",
+      "province": "Eastern Province",
+      "description": "Kumana, formerly known as Yala East, is renowned for its birdlife, especially during the nesting season from April to July. The park features lagoons, mangroves, and scrublands attracting numerous water birds. It's also home to elephants, leopards, and crocodiles.",
+      "images": [
+        "media/destinations/kumana-national-park/gettyimages-1238033738-612x612.jpg",
+        "media/destinations/kumana-national-park/gettyimages-150373413-612x612.jpg",
+        "media/destinations/kumana-national-park/gettyimages-1238042183-612x612.jpg",
+        "media/destinations/kumana-national-park/gettyimages-1238042332-612x612.jpg",
+        "media/destinations/kumana-national-park/gettyimages-1238042466-612x612.jpg",
+        "media/destinations/kumana-national-park/gettyimages-1388220805-612x612.jpg"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Delft Island",
+      "district": "Jaffna",
+      "province": "Northern Province",
+      "description": "Delft Island, accessible by ferry from Jaffna, is known for its wild ponies descended from horses brought by Portuguese colonists. The island features coral walls, a baobab tree, and Dutch fort ruins. Its remote location offers a glimpse into traditional Jaffna Tamil culture.",
+      "images": [
+        "media/destinations/delft-island/gettyimages-640494560-612x612.jpg",
+        "media/destinations/delft-island/gettyimages-1137823460-612x612.jpg",
+        "media/destinations/delft-island/gettyimages-1149870880-612x612.jpg",
+        "media/destinations/delft-island/gettyimages-1233392365-612x612.jpg",
+        "media/destinations/delft-island/gettyimages-1233392438-612x612.jpg",
+        "media/destinations/delft-island/gettyimages-1360547641-612x612.jpg"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Ritigala Monastery",
+      "district": "Anuradhapura",
+      "province": "North Central Province",
+      "description": "Ritigala is an ancient Buddhist monastery complex located on a mountain rich in medicinal herbs. The ruins feature unique architectural elements and meditation platforms. The site remains largely unexcavated, creating a mystical atmosphere surrounded by dense forest.",
+      "images": [
+        "media/destinations/ritigala-monastery/gettyimages-552970359-612x612.jpg",
+        "media/destinations/ritigala-monastery/gettyimages-552970389-612x612.jpg",
+        "media/destinations/ritigala-monastery/gettyimages-552970485-612x612.jpg",
+        "media/destinations/ritigala-monastery/gettyimages-641114384-612x612.jpg",
+        "media/destinations/ritigala-monastery/gettyimages-1072542808-612x612.jpg",
+        "media/destinations/ritigala-monastery/gettyimages-1072542826-612x612.jpg"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Pigeon Island",
+      "district": "Trincomalee",
+      "province": "Eastern Province",
+      "description": "Pigeon Island National Park is one of the best snorkeling and diving spots in Sri Lanka. The island's coral reefs are home to over 300 species of coral reef fish, including blacktip reef sharks. The crystal-clear waters and white sandy beaches make it a tropical paradise.",
+      "images": [
+        "media/destinations/pigeon-island/gettyimages-951634466-612x612.jpg",
+        "media/destinations/pigeon-island/gettyimages-974891804-612x612.jpg",
+        "media/destinations/pigeon-island/gettyimages-975262264-612x612.jpg",
+        "media/destinations/pigeon-island/gettyimages-1150696499-612x612.jpg",
+        "media/destinations/pigeon-island/gettyimages-1499193663-612x612.jpg",
+        "media/destinations/pigeon-island/gettyimages-1499194005-612x612.jpg"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Ambuluwawa Tower",
+      "district": "Kandy",
+      "province": "Central Province",
+      "description": "Ambuluwawa is a biodiversity complex and religious site featuring a unique spiral tower offering 360-degree views. The tower combines architectural elements from Buddhism, Hinduism, Islam, and Christianity. The climb up the narrow spiral staircase is thrilling and rewarding.",
+      "images": [
+        "media/destinations/ambuluwawa-tower/ambuluwawa-tower-sri-lanka_249973-1549.jpg",
+        "media/destinations/ambuluwawa-tower/gettyimages-1389443879-612x612.jpg",
+        "media/destinations/ambuluwawa-tower/gettyimages-1990338115-612x612.jpg"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Kalkudah",
+      "district": "Batticaloa",
+      "province": "Eastern Province",
+      "description": "Kalkudah is a serene beach town known for its calm waters and beautiful sandy beaches. It is a popular location for relaxation and water sports. The town offers a peaceful atmosphere away from the crowds, with nearby attractions including Pasikudah Beach and the Batticaloa Lagoon.",
+      "images": [
+        "media/destinations/kalkudah/gettyimages-521714280-612x612.jpg",
+        "media/destinations/kalkudah/gettyimages-550859215-612x612.jpg",
+        "media/destinations/kalkudah/gettyimages-550859339-612x612.jpg",
+        "media/destinations/kalkudah/gettyimages-1962509573-612x612.jpg",
+        "media/destinations/kalkudah/gettyimages-1962509569-612x612.jpg",
+        "media/destinations/kalkudah/gettyimages-1354133860-612x612.jpg"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Dikwella Beach",
+      "district": "Matara",
+      "province": "Southern Province",
+      "description": "Dikwella is a quiet beach town featuring pristine beaches, coconut groves, and the famous Dikwella Blow Hole where sea water sprays high into the air. The nearby Wewurukannala Vihara temple features a massive Buddha statue and colorful murals depicting Buddhist hell.",
+      "images": [
+        "media/destinations/dikwella-beach/gettyimages-986434018-612x612.jpg",
+        "media/destinations/dikwella-beach/gettyimages-924406128-612x612.jpg",
+        "media/destinations/dikwella-beach/gettyimages-924406150-612x612.jpg",
+        "media/destinations/dikwella-beach/gettyimages-957468974-612x612.jpg",
+        "media/destinations/dikwella-beach/gettyimages-947613228-612x612.jpg",
+        "media/destinations/dikwella-beach/gettyimages-947613164-612x612.jpg"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Mount Lavinia Beach",
+      "district": "Colombo",
+      "province": "Western Province",
+      "description": "Mount Lavinia Beach is the closest major beach to Colombo, featuring golden sand and the historic Mount Lavinia Hotel. The beach is popular for swimming, surfing, and watching spectacular sunsets. The beachfront promenade is lined with restaurants serving fresh seafood.",
+      "images": [
+        "media/destinations/mount-lavania-beach/gettyimages-97814721-612x612.jpg",
+        "media/destinations/mount-lavania-beach/gettyimages-1246356984-612x612.jpg",
+        "media/destinations/mount-lavania-beach/gettyimages-587152944-612x612.jpg",
+        "media/destinations/mount-lavania-beach/gettyimages-907819542-612x612.jpg",
+        "media/destinations/mount-lavania-beach/gettyimages-948816400-612x612.jpg",
+        "media/destinations/mount-lavania-beach/gettyimages-1059305788-612x612.jpg"
+      ]
+    }
+  ]
+}
